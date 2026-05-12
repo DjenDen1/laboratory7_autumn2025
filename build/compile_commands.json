@@ -1,0 +1,122 @@
+[
+{
+  "directory": "C:/codeCPP/lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -isystem C:/codeCPP/lab7/build/_deps/googletest-src/googletest/include -isystem C:/codeCPP/lab7/build/_deps/googletest-src/googletest -g -std=gnu++17 -o CMakeFiles\\laboratory7.dir\\main.cpp.obj -c C:\\codeCPP\\lab7\\main.cpp",
+  "file": "C:/codeCPP/lab7/main.cpp",
+  "output": "C:/codeCPP/lab7/build/CMakeFiles/laboratory7.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/codeCPP/lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -isystem C:/codeCPP/lab7/build/_deps/googletest-src/googletest/include -isystem C:/codeCPP/lab7/build/_deps/googletest-src/googletest -g -std=gnu++17 -o CMakeFiles\\laboratory7.dir\\functions.cpp.obj -c C:\\codeCPP\\lab7\\functions.cpp",
+  "file": "C:/codeCPP/lab7/functions.cpp",
+  "output": "C:/codeCPP/lab7/build/CMakeFiles/laboratory7.dir/functions.cpp.obj"
+},
+{
+  "directory": "C:/codeCPP/lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -isystem C:/codeCPP/lab7/build/_deps/googletest-src/googletest/include -isystem C:/codeCPP/lab7/build/_deps/googletest-src/googletest -g -std=gnu++17 -o CMakeFiles\\laboratory7.dir\\functions2.cpp.obj -c C:\\codeCPP\\lab7\\functions2.cpp",
+  "file": "C:/codeCPP/lab7/functions2.cpp",
+  "output": "C:/codeCPP/lab7/build/CMakeFiles/laboratory7.dir/functions2.cpp.obj"
+},
+{
+  "directory": "C:/codeCPP/lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -isystem C:/codeCPP/lab7/build/_deps/googletest-src/googletest/include -isystem C:/codeCPP/lab7/build/_deps/googletest-src/googletest -g -std=gnu++17 -o CMakeFiles\\laboratory7.dir\\functions3.cpp.obj -c C:\\codeCPP\\lab7\\functions3.cpp",
+  "file": "C:/codeCPP/lab7/functions3.cpp",
+  "output": "C:/codeCPP/lab7/build/CMakeFiles/laboratory7.dir/functions3.cpp.obj"
+},
+{
+  "directory": "C:/codeCPP/lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -isystem C:/codeCPP/lab7/build/_deps/googletest-src/googletest/include -isystem C:/codeCPP/lab7/build/_deps/googletest-src/googletest -g -std=gnu++17 -o CMakeFiles\\laboratory7.dir\\functions4.cpp.obj -c C:\\codeCPP\\lab7\\functions4.cpp",
+  "file": "C:/codeCPP/lab7/functions4.cpp",
+  "output": "C:/codeCPP/lab7/build/CMakeFiles/laboratory7.dir/functions4.cpp.obj"
+},
+{
+  "directory": "C:/codeCPP/lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -isystem C:/codeCPP/lab7/build/_deps/googletest-src/googletest/include -isystem C:/codeCPP/lab7/build/_deps/googletest-src/googletest -g -std=gnu++17 -o CMakeFiles\\laboratory7.dir\\functions5.cpp.obj -c C:\\codeCPP\\lab7\\functions5.cpp",
+  "file": "C:/codeCPP/lab7/functions5.cpp",
+  "output": "C:/codeCPP/lab7/build/CMakeFiles/laboratory7.dir/functions5.cpp.obj"
+},
+{
+  "directory": "C:/codeCPP/lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -isystem C:/codeCPP/lab7/build/_deps/googletest-src/googletest/include -isystem C:/codeCPP/lab7/build/_deps/googletest-src/googletest -g -std=gnu++17 -o CMakeFiles\\laboratory7.dir\\running_test.cpp.obj -c C:\\codeCPP\\lab7\\running_test.cpp",
+  "file": "C:/codeCPP/lab7/running_test.cpp",
+  "output": "C:/codeCPP/lab7/build/CMakeFiles/laboratory7.dir/running_test.cpp.obj"
+},
+{
+  "directory": "C:/codeCPP/lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -isystem C:/codeCPP/lab7/build/_deps/googletest-src/googletest/include -isystem C:/codeCPP/lab7/build/_deps/googletest-src/googletest -g -std=gnu++17 -o CMakeFiles\\laboratory7.dir\\functions6.cpp.obj -c C:\\codeCPP\\lab7\\functions6.cpp",
+  "file": "C:/codeCPP/lab7/functions6.cpp",
+  "output": "C:/codeCPP/lab7/build/CMakeFiles/laboratory7.dir/functions6.cpp.obj"
+},
+{
+  "directory": "C:/codeCPP/lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -isystem C:/codeCPP/lab7/build/_deps/googletest-src/googletest/include -isystem C:/codeCPP/lab7/build/_deps/googletest-src/googletest -g -std=gnu++17 -o CMakeFiles\\laboratory7.dir\\functions7.cpp.obj -c C:\\codeCPP\\lab7\\functions7.cpp",
+  "file": "C:/codeCPP/lab7/functions7.cpp",
+  "output": "C:/codeCPP/lab7/build/CMakeFiles/laboratory7.dir/functions7.cpp.obj"
+},
+{
+  "directory": "C:/codeCPP/lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -isystem C:/codeCPP/lab7/build/_deps/googletest-src/googletest/include -isystem C:/codeCPP/lab7/build/_deps/googletest-src/googletest -g -std=gnu++17 -o CMakeFiles\\laboratory7.dir\\functions8.cpp.obj -c C:\\codeCPP\\lab7\\functions8.cpp",
+  "file": "C:/codeCPP/lab7/functions8.cpp",
+  "output": "C:/codeCPP/lab7/build/CMakeFiles/laboratory7.dir/functions8.cpp.obj"
+},
+{
+  "directory": "C:/codeCPP/lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -std=gnu++17 -o CMakeFiles\\ctest_task4.dir\\test_ctest_task4.cpp.obj -c C:\\codeCPP\\lab7\\test_ctest_task4.cpp",
+  "file": "C:/codeCPP/lab7/test_ctest_task4.cpp",
+  "output": "C:/codeCPP/lab7/build/CMakeFiles/ctest_task4.dir/test_ctest_task4.cpp.obj"
+},
+{
+  "directory": "C:/codeCPP/lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -std=gnu++17 -o CMakeFiles\\ctest_task4.dir\\functions4.cpp.obj -c C:\\codeCPP\\lab7\\functions4.cpp",
+  "file": "C:/codeCPP/lab7/functions4.cpp",
+  "output": "C:/codeCPP/lab7/build/CMakeFiles/ctest_task4.dir/functions4.cpp.obj"
+},
+{
+  "directory": "C:/codeCPP/lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -std=gnu++17 -o CMakeFiles\\ctest_task5.dir\\test_ctest_task5.cpp.obj -c C:\\codeCPP\\lab7\\test_ctest_task5.cpp",
+  "file": "C:/codeCPP/lab7/test_ctest_task5.cpp",
+  "output": "C:/codeCPP/lab7/build/CMakeFiles/ctest_task5.dir/test_ctest_task5.cpp.obj"
+},
+{
+  "directory": "C:/codeCPP/lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -std=gnu++17 -o CMakeFiles\\ctest_task5.dir\\functions5.cpp.obj -c C:\\codeCPP\\lab7\\functions5.cpp",
+  "file": "C:/codeCPP/lab7/functions5.cpp",
+  "output": "C:/codeCPP/lab7/build/CMakeFiles/ctest_task5.dir/functions5.cpp.obj"
+},
+{
+  "directory": "C:/codeCPP/lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -std=gnu++17 -o CMakeFiles\\ctest_task3.dir\\test_ctest_task3.cpp.obj -c C:\\codeCPP\\lab7\\test_ctest_task3.cpp",
+  "file": "C:/codeCPP/lab7/test_ctest_task3.cpp",
+  "output": "C:/codeCPP/lab7/build/CMakeFiles/ctest_task3.dir/test_ctest_task3.cpp.obj"
+},
+{
+  "directory": "C:/codeCPP/lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -std=gnu++17 -o CMakeFiles\\ctest_task3.dir\\functions3.cpp.obj -c C:\\codeCPP\\lab7\\functions3.cpp",
+  "file": "C:/codeCPP/lab7/functions3.cpp",
+  "output": "C:/codeCPP/lab7/build/CMakeFiles/ctest_task3.dir/functions3.cpp.obj"
+},
+{
+  "directory": "C:/codeCPP/lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/codeCPP/lab7/build/_deps/googletest-src/googlemock/include -IC:/codeCPP/lab7/build/_deps/googletest-src/googlemock -isystem C:/codeCPP/lab7/build/_deps/googletest-src/googletest/include -isystem C:/codeCPP/lab7/build/_deps/googletest-src/googletest -g -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o _deps\\googletest-build\\googlemock\\CMakeFiles\\gmock.dir\\src\\gmock-all.cc.obj -c C:\\codeCPP\\lab7\\build\\_deps\\googletest-src\\googlemock\\src\\gmock-all.cc",
+  "file": "C:/codeCPP/lab7/build/_deps/googletest-src/googlemock/src/gmock-all.cc",
+  "output": "C:/codeCPP/lab7/build/_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj"
+},
+{
+  "directory": "C:/codeCPP/lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -isystem C:/codeCPP/lab7/build/_deps/googletest-src/googlemock/include -isystem C:/codeCPP/lab7/build/_deps/googletest-src/googlemock -isystem C:/codeCPP/lab7/build/_deps/googletest-src/googletest/include -isystem C:/codeCPP/lab7/build/_deps/googletest-src/googletest -g -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o _deps\\googletest-build\\googlemock\\CMakeFiles\\gmock_main.dir\\src\\gmock_main.cc.obj -c C:\\codeCPP\\lab7\\build\\_deps\\googletest-src\\googlemock\\src\\gmock_main.cc",
+  "file": "C:/codeCPP/lab7/build/_deps/googletest-src/googlemock/src/gmock_main.cc",
+  "output": "C:/codeCPP/lab7/build/_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj"
+},
+{
+  "directory": "C:/codeCPP/lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/codeCPP/lab7/build/_deps/googletest-src/googletest/include -IC:/codeCPP/lab7/build/_deps/googletest-src/googletest -g -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o _deps\\googletest-build\\googletest\\CMakeFiles\\gtest.dir\\src\\gtest-all.cc.obj -c C:\\codeCPP\\lab7\\build\\_deps\\googletest-src\\googletest\\src\\gtest-all.cc",
+  "file": "C:/codeCPP/lab7/build/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "output": "C:/codeCPP/lab7/build/_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj"
+},
+{
+  "directory": "C:/codeCPP/lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -isystem C:/codeCPP/lab7/build/_deps/googletest-src/googletest/include -isystem C:/codeCPP/lab7/build/_deps/googletest-src/googletest -g -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o _deps\\googletest-build\\googletest\\CMakeFiles\\gtest_main.dir\\src\\gtest_main.cc.obj -c C:\\codeCPP\\lab7\\build\\_deps\\googletest-src\\googletest\\src\\gtest_main.cc",
+  "file": "C:/codeCPP/lab7/build/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "output": "C:/codeCPP/lab7/build/_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj"
+}
+]

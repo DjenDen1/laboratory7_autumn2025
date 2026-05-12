@@ -1,0 +1,109 @@
+Start testing: May 10 18:47 Томск (зима)
+----------------------------------------------------------
+Unable to find executable: C:/codeCPP/lab7/testingQ_CTEST/laboratory7
+1/5 Testing: Test_0,
+1/5 Test: Test_0,
+Command: "" "0"
+Directory: C:/codeCPP/lab7/build
+"Test_0," start time: 
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Test_0," end time: May 10 18:47 Томск (зима)
+"Test_0," time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/5 Testing: ctest_task4
+2/5 Test: ctest_task4
+Command: "C:/codeCPP/lab7/testingQ_CTEST/ctest_task4.exe"
+Directory: C:/codeCPP/lab7/build
+"ctest_task4" start time: May 10 18:47 Томск (зима)
+Output:
+----------------------------------------------------------
+TEST APPLICATED
+<end of output>
+Test time =   0.11 sec
+----------------------------------------------------------
+Test Passed.
+"ctest_task4" end time: May 10 18:47 Томск (зима)
+"ctest_task4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/5 Testing: ctest_task5
+3/5 Test: ctest_task5
+Command: "C:/codeCPP/lab7/testingQ_CTEST/ctest_task5.exe"
+Directory: C:/codeCPP/lab7/build
+"ctest_task5" start time: May 10 18:47 Томск (зима)
+Output:
+----------------------------------------------------------
+TEST APPLICATED
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"ctest_task5" end time: May 10 18:47 Томск (зима)
+"ctest_task5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/5 Testing: ctest_task3
+4/5 Test: ctest_task3
+Command: "C:/codeCPP/lab7/testingQ_CTEST/ctest_task3.exe"
+Directory: C:/codeCPP/lab7/build
+"ctest_task3" start time: May 10 18:47 Томск (зима)
+Output:
+----------------------------------------------------------
+TEST TASK 3: ALL CASES APPLICATED
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"ctest_task3" end time: May 10 18:47 Томск (зима)
+"ctest_task3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/5 Testing: MainApplicationTest
+5/5 Test: MainApplicationTest
+Command: "C:/codeCPP/lab7/build/laboratory7.exe"
+Directory: C:/codeCPP/lab7/build
+"MainApplicationTest" start time: May 10 18:47 Томск (зима)
+Output:
+----------------------------------------------------------
+[ASSERT] Tasks 1-2: Passed!
+[GTEST] Running remaining tests...
+[==========] Running 4 tests from 4 test suites.
+[----------] Global test environment set-up.
+[----------] 1 test from EquationTest
+[ RUN      ] EquationTest.Task3
+[       OK ] EquationTest.Task3 (0 ms)
+[----------] 1 test from EquationTest (0 ms total)
+
+[----------] 1 test from CalcTest
+[ RUN      ] CalcTest.Task6
+[       OK ] CalcTest.Task6 (0 ms)
+[----------] 1 test from CalcTest (0 ms total)
+
+[----------] 1 test from BitTest
+[ RUN      ] BitTest.Task7
+[       OK ] BitTest.Task7 (0 ms)
+[----------] 1 test from BitTest (0 ms total)
+
+[----------] 1 test from FenceTest
+[ RUN      ] FenceTest.Task8
+[       OK ] FenceTest.Task8 (0 ms)
+[----------] 1 test from FenceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 4 test suites ran. (0 ms total)
+[  PASSED  ] 4 tests.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"MainApplicationTest" end time: May 10 18:47 Томск (зима)
+"MainApplicationTest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: May 10 18:47 Томск (зима)

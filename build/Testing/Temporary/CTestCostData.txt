@@ -1,0 +1,7 @@
+Test_0, 0 0
+ctest_task4 1 0.110584
+ctest_task5 1 0.0746926
+ctest_task3 1 0.0640373
+MainApplicationTest 1 0.0081969
+---
+Test_0,
